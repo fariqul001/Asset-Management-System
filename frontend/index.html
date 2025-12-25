@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Asset Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Right Login/Register -->
+    <div class="top-bar">
+        <button id="loginBtn">Login / Register</button>
+    </div>
+
+    <!-- Center Buttons -->
+    <div class="center-buttons">
+        <button class="info-btn">Company Info</button>
+        <button class="info-btn">Plans</button>
+        <button class="info-btn">Mission & Vision</button>
+    </div>
+
+
+    <!-- Company Info Popup -->
+<div id="companyPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" id="closeCompany">&times;</span>
+        <h2>Company Information</h2>
+        <p>
+            We are a trusted investment company providing secure and
+            transparent asset management services for our members.
+        </p>
+    </div>
+</div>
+
+
+<!-- Register Popup -->
+<div id="registerPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" id="closeRegister">&times;</span>
+        <h2>Create Account</h2>
+
+        <input type="text" placeholder="Full Name">
+        <input type="email" placeholder="Email">
+        <input type="password" placeholder="Password">
+        <input type="text" placeholder="Phone Number">
+        <input type="text" placeholder="Address">
+        <input type="text" placeholder="NID Number">
+
+        <button class="submit-btn">Register</button>
+    </div>
+</div>
+
+
+<!-- Success Notification -->
+<div id="successNotification" class="notification">
+    Account created successfully!
+</div>
+
+<!-- Credential Preview Popup -->
+<div id="credentialPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" id="closeCredential">&times;</span>
+        <h3>Login Credentials</h3>
+        <p><strong>Email:</strong> <span id="credEmail"></span></p>
+        <p><strong>Password:</strong> <span id="credPassword"></span></p>
+    </div>
+</div>
+
+<!-- Login Popup -->
+<div id="loginPopup" class="popup">
+    <div class="popup-content">
+        <span class="close-btn" id="closeLogin">&times;</span>
+        <h2>Login</h2>
+
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button class="submit-btn" id="loginSubmit">Login</button>
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
